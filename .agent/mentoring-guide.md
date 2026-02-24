@@ -32,5 +32,12 @@ Es tu lista de compras. Ahí le decimos a **Maven** qué librerías necesitamos 
 > [!TIP]
 > No intentes memorizar todo. Enfócate en entender el **flujo del dato**. Si entiendes por dónde entra y por dónde sale la información, el resto es sintaxis que podemos buscar juntos.
 
+## 6. Nuestra Dinámica: El Desafío del Código
+Para que realmente aprendas, no basta con ver cómo escribo. A partir de ahora usaremos la dinámica de **"Pieza Clave"**:
+1. Yo prepararé la estructura, las librerías y la lógica más compleja o repetitiva.
+2. Te dejaré una o varias **piezas clave** sin terminar, con comentarios tipo `// TODO: TU TURNO`.
+3. Tú completarás esa parte basándote en mis explicaciones previas.
+4. Juntos verificaremos si el código compila y funciona.
+
 ---
 **¿Tienes alguna duda sobre alguna de estas capas antes de ver el código real?**

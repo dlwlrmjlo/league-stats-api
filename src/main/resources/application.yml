@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: league-stats-api
+    
+  # Configuración Base de Datos H2 (En memoria para desarrollo)
+  datasource:
+    url: jdbc:h2:mem:leaguestatsdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password: 
+    driverClassName: org.h2.Driver
+
+  # Configuración JPA (Hibernate)
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update # Actualiza el esquema de la DB automáticamente basado en las Entities (Útil para dev)
+    show-sql: true # Muestra en consola las queries SQL que Hibernate ejecuta por detrás
+    properties:
+      hibernate:
+        format_sql: true # Formatea las queries para que sean legibles
+
+  # Consola web para ver la base de datos H2 (útil para debug)
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: 8080 # Puerto donde escuchará nuestra API (Tomcat embebido)
